@@ -483,3 +483,8 @@ html.js .xh.xh-in .xh-intro{transition-delay:.6s}html.js .xh.xh-in .xh-note{tran
 .prod-lead .prod-shot{align-self:center;min-height:0;height:auto;aspect-ratio:1046/497;margin:28px 0 28px 28px;border:1px solid var(--line);border-radius:14px}
 @media(max-width:900px){.prod-lead .prod-shot{align-self:stretch;height:auto;margin:0;border:0;border-bottom:1px solid var(--line);border-radius:0}}
 .mini .im-shot{height:auto;aspect-ratio:1046/497}
+.logo img{width:auto;height:36px}
+.f-brand img{width:auto;height:34px}
+.xh-splash-mark img{width:auto;height:160px}
+@media(max-width:760px){.logo img{height:30px}}
+@media(max-width:400px){.logo img{width:auto;height:25px}}
